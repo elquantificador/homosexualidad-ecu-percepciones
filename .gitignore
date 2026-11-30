@@ -14,7 +14,6 @@ data/final/*
 !data/final/README.md
 
 # Datos sin descarga pública: se versionan (ver documentation/ficha.md)
-!data/raw/ab_04_19.csv
 !data/raw/EMA_2019.csv
 !data/raw/EMA_2020.csv
 !data/raw/EMA_2021.csv
