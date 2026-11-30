@@ -1,17 +1,18 @@
 # Este script analiza las percepciones de los ecuatorianos sobre la homosexualidad usando la
 # Encuesta Mundial de Valores (WVS). Los datos utilizados están almacenados en el GitHub del LIDE
-# https://github.com/laboratoriolide/WVSEcuador. Para consultar la fuente original, visita la 
+# https://github.com/laboratoriolide/WVSEcuador; code/cleaning/00_download_wvs.R los
+# descarga a data/raw. Para consultar la fuente original, visita la 
 # página de la WVSA www.worldvaluessurvey.org.
 
 # Cargar librerías ----
-if(!require(tidyverse)) install.packages("tidyverse", repos = "http://cran.us.r-project.org")
-if(!require(scales)) install.packages("scales", repos = "http://cran.us.r-project.org")
-if(!require(patchwork)) install.packages("patchwork", repos = "http://cran.us.r-project.org")
-if(!require(haven)) install.packages("haven", repos = "http://cran.us.r-project.org")
-if(!require(labelled)) install.packages("labelled", repos = "http://cran.us.r-project.org")
+library(tidyverse)
+library(scales)
+library(patchwork)
+library(haven)
+library(labelled)
 
 # Cargar datos ----
-WVSEcuador <- read_dta("https://github.com/laboratoriolide/WVSEcuador/raw/main/data/WVSEcuador.dta")
+WVSEcuador <- read_dta("data/raw/WVSEcuador.dta")
 
 # Etiquetas de las variables
 WVSEcuador_labels <- var_label(WVSEcuador)
@@ -73,7 +74,7 @@ plot_WVS_veci_homo <-
                                 plot.caption = element_text(hjust = 0, color="grey30", face = 'italic'))); plot_WVS_veci_homo
 
 # Guardar el gráfico
-ggsave("figures/plot_WVS_veci_homo.png", plot = plot_WVS_veci_homo, device = "png", width = 8, height = 5, dpi = 900)
+ggsave("outputs/graphs/plot_WVS_veci_homo.png", plot = plot_WVS_veci_homo, device = "png", width = 8, height = 5, dpi = 900)
 
 # D081: Las parejas homosexuales son tan buenos padres como otras parejas ----
 # Renombrar los niveles de la variable
@@ -100,4 +101,4 @@ plot_WVS_padres_homo <- D081 %>%
         plot.caption = element_text(hjust = 0, color="grey30")); plot_WVS_padres_homo
 
 # Guardar el gráfico
-ggsave("figures/plot_WVS_padres_homo.png", plot = plot_WVS_padres_homo, device = "png", width = 12.5, height = 7, dpi = 1200)
+ggsave("outputs/graphs/plot_WVS_padres_homo.png", plot = plot_WVS_padres_homo, device = "png", width = 12.5, height = 7, dpi = 1200)

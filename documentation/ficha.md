@@ -1,8 +1,7 @@
 # Ficha del artículo
 
-Completa esta ficha al crear el repositorio y mantenla al día. Es el único
-lugar con datos propios del artículo; el README es igual en todos los
-repositorios.
+Es el único lugar con datos propios del artículo; el README es igual en todos
+los repositorios.
 
 ## Identificación
 
@@ -15,8 +14,9 @@ repositorios.
 
 ## Estado
 
-Publicado el 2023-07-02. Datos tomados del sitio; no queda nada pendiente para
-cerrar el artículo.
+Publicado el 2023-07-02. El repositorio se adaptó a la estructura de la
+plantilla en noviembre de 2026: `Rscript MASTER.R` corre de punta a punta y
+reproduce las cifras de las figuras publicadas.
 
 ## Pregunta y alcance
 
@@ -27,71 +27,72 @@ matrimonio igualitario y del derecho a postularse a cargos públicos
 (Barómetro de las Américas de LAPOP) y matrimonios del mismo sexo inscritos
 entre julio de 2019 y diciembre de 2022 (INEC y Registro Civil). La cobertura
 es nacional, y la unidad de análisis es la persona encuestada, salvo en los
-registros de matrimonios, donde es el matrimonio inscrito.
+registros de matrimonios, donde es el matrimonio inscrito. Las estimaciones de
+LAPOP usan el diseño muestral (UPM `upm`, estrato `estratopri`, ponderador
+`weight1500`); las de la WVS son proporciones sin ponderar con su error
+estándar.
 
 ## Requisitos
 
-- R: versión no documentada en el repositorio.
-- Paquetes de R: haven, here, janitor, labelled, lubridate, patchwork, scales,
-  stringr, survey, tidyverse. Los scripts los instalan si faltan. Para
-  compilar `report/report.Rmd` también se necesitan knitr y rmarkdown, y
-  opcionalmente LaTeX para el PDF.
+- R 4.5.2 (versión con la que se verificó la corrida de noviembre de 2026).
+- Paquetes de R: haven, janitor, labelled, lubridate, patchwork, purrr,
+  scales, stringr, survey, tidyverse. Las versiones usadas quedan en
+  `outputs/tables/session_info.txt`.
+- Conexión a internet para descargar la base de la WVS.
 
 ## Fuentes de datos
 
 | Fuente | Institución | Periodo | Acceso | Script |
 |---|---|---|---|---|
-| Barómetro de las Américas (AmericasBarometer), base de Ecuador preparada por LIDE | LAPOP, Vanderbilt University | Rondas 2004 a 2019 (el artículo usa las preguntas sobre matrimonio igualitario y cargos públicos) | Descarga automática desde `laboratoriolide/americas-barometer` en GitHub; copia local en `data/ab_04_19.csv`. Fuente original: www.LapopSurveys.org | `code/lapop_analysis.R` |
-| Encuesta Mundial de Valores (WVS), base de Ecuador | World Values Survey Association | Rondas 2013 y 2018 | Descarga automática desde `laboratoriolide/WVSEcuador` en GitHub (archivo `.dta`). Fuente original: www.worldvaluessurvey.org | `code/wvs_analysis.R` |
-| Estadística de Matrimonios (EMA), registros de matrimonios | INEC y Registro Civil | Inscripciones 2019 a 2022 (el gráfico usa julio de 2019 a diciembre de 2022) | Manual: los cuatro CSV están incluidos en `data/` (`EMA_2019.csv` a `EMA_2022.csv`); el repositorio no documenta la descarga original | `code/matrimonios_analysis.R` |
+| Barómetro de las Américas (AmericasBarometer), base de Ecuador preparada por LIDE | LAPOP, Vanderbilt University | Rondas 2004 a 2019 | Versionada en `data/raw/ab_04_19.csv`. El script original la descargaba de `laboratoriolide/americas-barometer`, que ya no existe; la base equivalente está en el repositorio privado `laboratoriolide/datos-americas-barometer`. Fuente original: www.LapopSurveys.org | `code/analysis/01_describe_lapop.R` |
+| Estadística de Matrimonios (EMA), registros de matrimonios | INEC y Registro Civil | Inscripciones 2019 a 2022 | Manual: versionada en `data/raw/EMA_2019.csv` a `data/raw/EMA_2022.csv` | `code/analysis/02_describe_matrimonios.R` |
+| Encuesta Mundial de Valores (WVS), base de Ecuador | World Values Survey Association | Rondas 2013 y 2018 | Descarga automática desde `laboratoriolide/WVSEcuador` en GitHub. Fuente original: www.worldvaluessurvey.org | `code/cleaning/00_download_wvs.R` |
 
-Los archivos `EMA_*.csv` se leen desde `data/` sin descarga automática. Si
-necesitas obtenerlos de nuevo, ubícalos en esa misma carpeta con los mismos
-nombres; el de 2019 se guardó en UTF-8 a mano porque tenía tildes mal
-codificadas (según un comentario del script). El enlace oficial de INEC para
-estos registros no aparece en el repositorio; el sitio de INEC para
-matrimonios y divorcios es https://www.ecuadorencifras.gob.ec/matrimonios-divorcios/.
+Pasos manuales y datos versionados:
+
+- La base de LAPOP ya no se puede descargar de forma pública, así que se
+  conserva versionada en `data/raw/`. El script de análisis ya no la descarga.
+- Los archivos `EMA_*.csv` se obtuvieron a mano y se conservan versionados.
+  Si necesitas obtenerlos de nuevo, colócalos en `data/raw/` con los mismos
+  nombres; el de 2019 se guardó en UTF-8 a mano porque tenía tildes mal
+  codificadas (según un comentario del script). El repositorio no documenta
+  el enlace exacto; los registros están en
+  https://www.ecuadorencifras.gob.ec/matrimonios-divorcios/.
 
 ## Salidas
 
-- `figures/plot_WVS_veci_homo.png`: porcentaje que no querría un vecino
-  homosexual, por sexo, WVS 2013 y 2018.
-- `figures/plot_WVS_padres_homo.png`: acuerdo con que las parejas homosexuales
-  son tan buenos padres como otras parejas, WVS 2018.
-- `figures/grafico_lapop_matrimonio.png`: aprobación del matrimonio igualitario
-  por año, LAPOP.
-- `figures/grafico_lapop_politicos.png`: aprobación del derecho de las personas
-  homosexuales a postularse a cargos públicos, LAPOP.
-- `figures/grafico_matrimonios.png`: matrimonios del mismo sexo acumulados por
-  mes, julio de 2019 a diciembre de 2022.
-- `figures/grafico1_lapop_pride.png` y `figures/grafico2_lapop_pride.png`:
-  figuras antiguas presentes en el repositorio; ningún script de `code/` las
-  genera.
-- `report/report.html` y `report/report.docx`: versiones renderizadas del
-  texto del artículo.
+- `outputs/graphs/plot_WVS_veci_homo.png`: porcentaje que no querría un
+  vecino homosexual, por sexo, WVS 2013 y 2018 (gráfico 1 del artículo).
+- `outputs/graphs/grafico_lapop_matrimonio.png`: aprobación del matrimonio
+  igualitario por año, LAPOP (gráfico 2).
+- `outputs/graphs/grafico_matrimonios.png`: matrimonios del mismo sexo
+  acumulados por mes, julio de 2019 a diciembre de 2022 (gráfico 3).
+- `outputs/graphs/grafico_lapop_politicos.png`: aprobación del derecho de las
+  personas homosexuales a postularse a cargos públicos, LAPOP (gráfico 4).
+- `outputs/graphs/plot_WVS_padres_homo.png`: acuerdo con que las parejas
+  homosexuales son tan buenos padres como otras parejas, WVS 2018. No aparece
+  en el texto publicado.
+- `outputs/graphs/grafico1_lapop_pride.png` y
+  `outputs/graphs/grafico2_lapop_pride.png`: figuras antiguas; ningún script
+  las genera.
+- `outputs/tables/session_info.txt`: registro de la corrida.
 
-## Cómo replicar en este repositorio
+Las figuras de `article/images/` son las publicadas y el pipeline no las
+sobrescribe. La corrida de noviembre de 2026 reproduce las mismas cifras que
+las figuras publicadas; solo cambian detalles de estilo propios de la versión
+actual de ggplot2 (color del texto de los ejes y tamaño de los puntos).
 
-Este repositorio todavía no tiene `MASTER.R`; los pasos salen de su README
-anterior y de los scripts.
+## Cambios al adaptar el repositorio
 
-1. Clona o descarga el repositorio y abre `quantificador-lgbt.Rproj` para que
-   las rutas relativas (`data/` y `figures/`) apunten a la raíz del proyecto.
-2. Ejecuta `code/lapop_analysis.R`. Descarga la base de LAPOP a
-   `data/ab_04_19.csv` (sobrescribe la copia local) y genera
-   `figures/grafico_lapop_matrimonio.png` y
-   `figures/grafico_lapop_politicos.png`.
-3. Ejecuta `code/matrimonios_analysis.R`. Lee `data/EMA_2019.csv` a
-   `data/EMA_2022.csv` (ya incluidos) y genera
-   `figures/grafico_matrimonios.png`.
-4. Ejecuta `code/wvs_analysis.R`. Lee la base de WVS desde GitHub, por lo que
-   necesita conexión a internet, y genera `figures/plot_WVS_veci_homo.png` y
-   `figures/plot_WVS_padres_homo.png`.
-5. Compila `report/report.Rmd` para reproducir el texto del artículo; usa las
-   figuras de `figures/`.
-
-El orden de los pasos 2 a 4 sigue el README anterior; los scripts son
-independientes entre sí.
+- Scripts movidos de `code/` a `code/analysis/` y numerados.
+- Datos movidos de `data/` a `data/raw/`; figuras de `figures/` a
+  `outputs/graphs/`; el informe `report/` (Rmd, HTML, Word y referencias) a
+  `documentation/archive/report/`, sin cambios.
+- En los scripts solo cambiaron las rutas, la instalación condicional de
+  paquetes (`if (!require(...)) install.packages(...)`) por `library()` y la
+  descarga de LAPOP, que se retiró porque la URL ya no existe. La lectura de la
+  WVS pasó de la URL de GitHub a `data/raw/WVSEcuador.dta`, que descarga
+  `code/cleaning/00_download_wvs.R`.
 
 ## README anterior
 

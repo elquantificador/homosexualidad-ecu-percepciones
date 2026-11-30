@@ -6,26 +6,26 @@
 
 # Cargar librerías
 
-if(!require(tidyverse)) install.packages("tidyverse", repos = "http://cran.us.r-project.org")
-if(!require(lubridate)) install.packages("lubridate", repos = "http://cran.us.r-project.org")
-if(!require(stringr)) install.packages("stringr", repos = "http://cran.us.r-project.org")
-if(!require(patchwork)) install.packages("patchwork", repos = "http://cran.us.r-project.org")
-if(!require(janitor)) install.packages("janitor", repos = "http://cran.us.r-project.org")
+library(tidyverse)
+library(lubridate)
+library(stringr)
+library(patchwork)
+library(janitor)
 
 # Cargar datos
 
 df22 <-
-  read.csv('data/EMA_2022.csv', sep = ';')
+  read.csv('data/raw/EMA_2022.csv', sep = ';')
 
 df21 <-
-  read.csv('data/EMA_2021.csv', sep = ';') %>% 
+  read.csv('data/raw/EMA_2021.csv', sep = ';') %>% 
   mutate(cod_pais1 = as.character(cod_pais1))
 
 df20 <-
-  read.csv('data/EMA_2020.csv', sep = ';') 
+  read.csv('data/raw/EMA_2020.csv', sep = ';') 
 
 df19 <-
-  read.csv('data/EMA_2019.csv') %>%  # Se tuvo que abrir en excel y guardar en UTF8 puesto que habia tildes
+  read.csv('data/raw/EMA_2019.csv') %>%  # Se tuvo que abrir en excel y guardar en UTF8 puesto que habia tildes
   janitor::clean_names()
 
 
@@ -122,7 +122,7 @@ grafico_matrimonios <-
 
 grafico_matrimonios
 
-ggsave("figures/grafico_matrimonios.png", 
+ggsave("outputs/graphs/grafico_matrimonios.png", 
        plot = grafico_matrimonios,
        device = "png", 
        width = 7, 

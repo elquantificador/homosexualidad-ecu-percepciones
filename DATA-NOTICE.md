@@ -2,13 +2,16 @@
 
 Este repositorio incluye archivos de datos publicados originalmente por
 terceros. LIDE no es titular de esos datos y no los licencia. Cada fuente
-mantiene sus propios términos de uso, citación y redistribución. Consulta la
-sección de fuentes del `README.md` y el sitio de cada institución antes de
+mantiene sus propios términos de uso, citación y redistribución. Consulta
+`documentation/fuentes.csv` y el sitio de cada institución antes de
 reutilizarlos.
 
 Carpetas con datos de fuente externa:
 
-- `data/`
+- `data/raw/`: la base de LAPOP y los registros de matrimonios de INEC se
+  versionan porque no se pueden descargar de nuevo de forma automática. La
+  base de la WVS la descarga `code/cleaning/00_download_wvs.R` y no se
+  versiona.
 
 Lo que LIDE sí produce, como tablas derivadas y resultados agregados, se
 distribuye bajo CC BY-NC 4.0 según `LICENSE-content`.

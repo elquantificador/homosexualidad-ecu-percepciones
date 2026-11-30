@@ -6,22 +6,16 @@
 
 # Cargar librerías
 
-if(!require(tidyverse)) install.packages("tidyverse", repos = "http://cran.us.r-project.org")
-if(!require(scales)) install.packages("scales", repos = "http://cran.us.r-project.org")
-if(!require(survey)) install.packages("survey", repos = "http://cran.us.r-project.org")
-if(!require(here)) install.packages("here", repos = "http://cran.us.r-project.org")
+library(tidyverse)
+library(scales)
+library(survey)
 
-# Cargar datos preparados desde el repositorio de GitHub del LIDE para esta base de datos
-
-
-# URL de la base de datos LAPOP
-url <- 'https://raw.githubusercontent.com/laboratoriolide/americas-barometer/main/output/csv/ab_04_19.csv'
-
-download.file(url, here('data/ab_04_19.csv'))
-
+# Cargar datos preparados por LIDE a partir del Barómetro de las Américas.
+# El repositorio de GitHub del que se descargaban ya no es público, así que se
+# usa la copia versionada en data/raw (ver documentation/ficha.md).
 
 df <- # Asignar a base de datos
-  read.csv('data/ab_04_19.csv')
+  read.csv('data/raw/ab_04_19.csv')
 
 # Crear diseño muestral mediante survey
 
@@ -100,7 +94,7 @@ grafico2 <-
   theme(plot.title = element_text(face = 'bold'),
         plot.caption = element_text(size = 8)); grafico2
 
-ggsave("figures/grafico_lapop_matrimonio.png",plot = grafico2, 
+ggsave("outputs/graphs/grafico_lapop_matrimonio.png",plot = grafico2, 
        device = "png", 
        width = 8, 
        height = 6, 
@@ -132,4 +126,4 @@ grafico1 <-
   theme_article_pride +
   theme(plot.title = element_text(face = 'bold')); grafico1
 
-ggsave("figures/grafico_lapop_politicos.png", device = "png", width = 12, height = 6, dpi = 1200)
+ggsave("outputs/graphs/grafico_lapop_politicos.png", device = "png", width = 12, height = 6, dpi = 1200)

@@ -1,7 +1,25 @@
-.Rproj.user
+# RStudio y R
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
-report/report.html
-report/report.docx
-figures/*.png
+Rplots.pdf
+
+# Datos: se regeneran con MASTER.R y se documentan en documentation/
+data/raw/*
+data/intermediate/*
+data/final/*
+!data/raw/README.md
+!data/intermediate/README.md
+!data/final/README.md
+
+# Datos sin descarga pública: se versionan (ver documentation/ficha.md)
+!data/raw/ab_04_19.csv
+!data/raw/EMA_2019.csv
+!data/raw/EMA_2020.csv
+!data/raw/EMA_2021.csv
+!data/raw/EMA_2022.csv
+
+# Intermedios del PDF del artículo. El PDF final, outputs/pdf/, se versiona.
+code/pdf/build/
+code/pdf/__pycache__/
