@@ -1,0 +1,102 @@
+{
+  "id": "homosexualidad-2023-grafico4",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "Aprobación del derecho a postularse a cargos políticos de la comunidad homosexual en Ecuador",
+      "subtitle": "¿Aprueba o desaprueba que las personas homosexuales puedan postularse para cargos públicos?"
+    },
+    "source_note": "Las cifras representan el % de personas que respondieron puntuaciones del 6 al 10 en la pregunta, donde 1 es extrema desaprobación y 10 es extrema aprobación. Las barras representan intervalos de confianza del 95% con errores ajustados por diseño muestral multietapa estratificado. Las encuestas fueron realizadas de enero a marzo de cada año, excepto la ronda 2016, realizada de noviembre 2016 a enero 2017. Fuente: El Barómetro de las Américas por el Proyecto de Opinión Pública de América Latina (LAPOP), www.LapopSurveys.org.",
+    "x": "anio",
+    "y": "porcentaje",
+    "low": "li",
+    "high": "ls",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "y_domain": [0, 50],
+    "palette": {
+      "Todas": "#647A8F"
+    },
+    "color_by": "grupo",
+    "tip_fields": [
+      {
+        "field": "anio",
+        "label": "Año"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Porcentaje",
+        "format": "percent_points"
+      },
+      {
+        "field": "li",
+        "label": "Límite inferior (IC 95%)",
+        "format": "percent_points"
+      },
+      {
+        "field": "ls",
+        "label": "Límite superior (IC 95%)",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/04_export_observable_json.R",
+  "data": [
+    {
+      "anio": "2006",
+      "porcentaje": 29.16,
+      "li": 26.44,
+      "ls": 31.87,
+      "etiqueta": "29,2%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2008",
+      "porcentaje": 33.02,
+      "li": 29.15,
+      "ls": 36.89,
+      "etiqueta": "33,0%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2010",
+      "porcentaje": 36.19,
+      "li": 33.21,
+      "ls": 39.16,
+      "etiqueta": "36,2%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2012",
+      "porcentaje": 33.87,
+      "li": 30.52,
+      "ls": 37.21,
+      "etiqueta": "33,9%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2014",
+      "porcentaje": 32.52,
+      "li": 28.8,
+      "ls": 36.25,
+      "etiqueta": "32,5%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2016",
+      "porcentaje": 39.97,
+      "li": 37.41,
+      "ls": 42.54,
+      "etiqueta": "40,0%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2019",
+      "porcentaje": 43.82,
+      "li": 41.28,
+      "ls": 46.36,
+      "etiqueta": "43,8%",
+      "grupo": "Todas"
+    }
+  ]
+}
