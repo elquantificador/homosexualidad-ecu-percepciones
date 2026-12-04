@@ -1,0 +1,83 @@
+{
+  "id": "homosexualidad-2023-grafico1",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "Percepciones de los ecuatorianos sobre la homosexualidad",
+      "subtitle": "¿Desearía no tener a un homosexual como vecino?"
+    },
+    "source_note": "Las cifras representan el porcentaje de personas que respondieron que preferiría no tener a un homosexual como vecino. Las barras representan intervalos de confianza del 95%. Fuente: Encuesta Mundial de Valores (WVS) rondas 2013 y 2018. Elaborado por: Laboratorio de Investigación para el Desarrollo del Ecuador (LIDE).",
+    "facet": "anio",
+    "x": "sexo",
+    "y": "porcentaje",
+    "low": "li",
+    "high": "ls",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "y_domain": [0, 50],
+    "palette": {
+      "Hombre": "#647A8F",
+      "Mujer": "#FFAC8E"
+    },
+    "tip_fields": [
+      {
+        "field": "anio",
+        "label": "Año"
+      },
+      {
+        "field": "sexo",
+        "label": "Sexo"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Porcentaje",
+        "format": "percent_points"
+      },
+      {
+        "field": "li",
+        "label": "Límite inferior (IC 95%)",
+        "format": "percent_points"
+      },
+      {
+        "field": "ls",
+        "label": "Límite superior (IC 95%)",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/04_export_observable_json.R",
+  "data": [
+    {
+      "anio": "2013",
+      "sexo": "Hombre",
+      "porcentaje": 37.11,
+      "li": 33.19,
+      "ls": 41.04,
+      "etiqueta": "37,1%"
+    },
+    {
+      "anio": "2013",
+      "sexo": "Mujer",
+      "porcentaje": 40.32,
+      "li": 36.46,
+      "ls": 44.19,
+      "etiqueta": "40,3%"
+    },
+    {
+      "anio": "2018",
+      "sexo": "Hombre",
+      "porcentaje": 35.25,
+      "li": 31.34,
+      "ls": 39.17,
+      "etiqueta": "35,3%"
+    },
+    {
+      "anio": "2018",
+      "sexo": "Mujer",
+      "porcentaje": 28.07,
+      "li": 24.55,
+      "ls": 31.59,
+      "etiqueta": "28,1%"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "homosexualidad-2023-grafico2",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "Aprobación del matrimonio igualitario en Ecuador",
+      "subtitle": "¿Aprueba que las parejas del mismo sexo puedan tener el derecho a casarse?"
+    },
+    "source_note": "Las cifras representan el % de personas que respondieron puntuaciones del 6 al 10 en la pregunta, donde 1 es extrema desaprobación y 10 es extrema aprobación. Las barras representan intervalos de confianza del 95% con errores ajustados por diseño muestral multietapa estratificado. Las encuestas fueron realizadas de enero a marzo de cada año, excepto la ronda 2016, realizada de noviembre 2016 a enero 2017. La encuesta del 2019 se realizó antes de junio 2019, cuando el matrimonio igualitario en Ecuador fue aceptado por la Corte Constitucional. Fuente: El Barómetro de las Américas por el Proyecto de Opinión Pública de América Latina (LAPOP), www.LapopSurveys.org.",
+    "x": "anio",
+    "y": "porcentaje",
+    "low": "li",
+    "high": "ls",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "y_domain": [0, 40],
+    "palette": {
+      "Todas": "#647A8F"
+    },
+    "color_by": "grupo",
+    "tip_fields": [
+      {
+        "field": "anio",
+        "label": "Año"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Porcentaje",
+        "format": "percent_points"
+      },
+      {
+        "field": "li",
+        "label": "Límite inferior (IC 95%)",
+        "format": "percent_points"
+      },
+      {
+        "field": "ls",
+        "label": "Límite superior (IC 95%)",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/04_export_observable_json.R",
+  "data": [
+    {
+      "anio": "2010",
+      "porcentaje": 14.99,
+      "li": 12.73,
+      "ls": 17.26,
+      "etiqueta": "15,0%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2012",
+      "porcentaje": 22.16,
+      "li": 18.39,
+      "ls": 25.92,
+      "etiqueta": "22,2%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2014",
+      "porcentaje": 11.89,
+      "li": 9.48,
+      "ls": 14.3,
+      "etiqueta": "11,9%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2016",
+      "porcentaje": 30,
+      "li": 27.67,
+      "ls": 32.33,
+      "etiqueta": "30,0%",
+      "grupo": "Todas"
+    },
+    {
+      "anio": "2019",
+      "porcentaje": 33.33,
+      "li": 30.67,
+      "ls": 36,
+      "etiqueta": "33,3%",
+      "grupo": "Todas"
+    }
+  ]
+}

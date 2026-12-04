@@ -1,0 +1,268 @@
+{
+  "id": "homosexualidad-2023-grafico3",
+  "kind": "line",
+  "config": {
+    "heading": {
+      "title": "Matrimonios del mismo sexo en Ecuador 2019-2022",
+      "subtitle": "Número de matrimonios del mismo sexo acumulados por cada mes"
+    },
+    "source_note": "Nota: Fuente: INEC",
+    "x": "fecha",
+    "y": "acumulado",
+    "series": "serie",
+    "value_format": "integer",
+    "show_points": true,
+    "palette": {
+      "Matrimonios del mismo sexo acumulados": "#647A8F"
+    }
+  },
+  "source_script": "code/analysis/04_export_observable_json.R",
+  "data": [
+    {
+      "fecha": "2019-07-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 30,
+      "mensual": 30
+    },
+    {
+      "fecha": "2019-08-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 49,
+      "mensual": 19
+    },
+    {
+      "fecha": "2019-09-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 106,
+      "mensual": 57
+    },
+    {
+      "fecha": "2019-10-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 195,
+      "mensual": 89
+    },
+    {
+      "fecha": "2019-11-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 308,
+      "mensual": 113
+    },
+    {
+      "fecha": "2019-12-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 417,
+      "mensual": 109
+    },
+    {
+      "fecha": "2020-01-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 475,
+      "mensual": 58
+    },
+    {
+      "fecha": "2020-02-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 556,
+      "mensual": 81
+    },
+    {
+      "fecha": "2020-03-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 595,
+      "mensual": 39
+    },
+    {
+      "fecha": "2020-05-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 601,
+      "mensual": 6
+    },
+    {
+      "fecha": "2020-06-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 624,
+      "mensual": 23
+    },
+    {
+      "fecha": "2020-07-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 665,
+      "mensual": 41
+    },
+    {
+      "fecha": "2020-08-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 698,
+      "mensual": 33
+    },
+    {
+      "fecha": "2020-09-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 725,
+      "mensual": 27
+    },
+    {
+      "fecha": "2020-10-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 774,
+      "mensual": 49
+    },
+    {
+      "fecha": "2020-11-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 796,
+      "mensual": 22
+    },
+    {
+      "fecha": "2020-12-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 844,
+      "mensual": 48
+    },
+    {
+      "fecha": "2021-01-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 858,
+      "mensual": 14
+    },
+    {
+      "fecha": "2021-02-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 877,
+      "mensual": 19
+    },
+    {
+      "fecha": "2021-03-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 887,
+      "mensual": 10
+    },
+    {
+      "fecha": "2021-04-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 902,
+      "mensual": 15
+    },
+    {
+      "fecha": "2021-05-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 923,
+      "mensual": 21
+    },
+    {
+      "fecha": "2021-06-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 944,
+      "mensual": 21
+    },
+    {
+      "fecha": "2021-07-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 966,
+      "mensual": 22
+    },
+    {
+      "fecha": "2021-08-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 986,
+      "mensual": 20
+    },
+    {
+      "fecha": "2021-09-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1014,
+      "mensual": 28
+    },
+    {
+      "fecha": "2021-10-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1042,
+      "mensual": 28
+    },
+    {
+      "fecha": "2021-11-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1067,
+      "mensual": 25
+    },
+    {
+      "fecha": "2021-12-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1094,
+      "mensual": 27
+    },
+    {
+      "fecha": "2022-01-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1109,
+      "mensual": 15
+    },
+    {
+      "fecha": "2022-02-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1115,
+      "mensual": 6
+    },
+    {
+      "fecha": "2022-03-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1138,
+      "mensual": 23
+    },
+    {
+      "fecha": "2022-04-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1154,
+      "mensual": 16
+    },
+    {
+      "fecha": "2022-05-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1171,
+      "mensual": 17
+    },
+    {
+      "fecha": "2022-06-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1180,
+      "mensual": 9
+    },
+    {
+      "fecha": "2022-07-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1200,
+      "mensual": 20
+    },
+    {
+      "fecha": "2022-08-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1233,
+      "mensual": 33
+    },
+    {
+      "fecha": "2022-09-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1261,
+      "mensual": 28
+    },
+    {
+      "fecha": "2022-10-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1291,
+      "mensual": 30
+    },
+    {
+      "fecha": "2022-11-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1321,
+      "mensual": 30
+    },
+    {
+      "fecha": "2022-12-01",
+      "serie": "Matrimonios del mismo sexo acumulados",
+      "acumulado": 1354,
+      "mensual": 33
+    }
+  ]
+}
