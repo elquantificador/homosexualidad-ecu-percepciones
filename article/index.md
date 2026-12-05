@@ -17,7 +17,7 @@ tags:
 - INEC
 - Opinión pública
 description: Después de un memorable final del mes del orgullo LGBT en Ecuador, Alonso Quijano y Daniel Sánchez analizan la opinión pública ecuatoriana en torno al tema de la homosexualidad. Los resultados muestran una realidad complicada y aún excesivamente intolerante, pero con un prospecto optimista para el futuro del país.
-doc_id: QNT-167B-142F-B52F
+doc_id: QNT-C7AD-8D95-219E
 edition: Febrero - Agosto 2023
 bibliography: references.bib
 csl: citation-es.csl
