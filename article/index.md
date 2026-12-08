@@ -5,7 +5,7 @@ date: '2023-07-02'
 slug: homosexualidad
 url: https://elquantificador.org/post/valores/2023-07-02-homosexualidad-que-piensan-los-ecuatorianos/
 authors:
-- Alonso Quijano Ruiz
+- Alonso Quijano-Ruiz
 - Daniel Sánchez Pazmiño
 categories:
 - Valores y comportamiento
@@ -17,7 +17,7 @@ tags:
 - INEC
 - Opinión pública
 description: Después de un memorable final del mes del orgullo LGBT en Ecuador, Alonso Quijano y Daniel Sánchez analizan la opinión pública ecuatoriana en torno al tema de la homosexualidad. Los resultados muestran una realidad complicada y aún excesivamente intolerante, pero con un prospecto optimista para el futuro del país.
-doc_id: QNT-C7AD-8D95-219E
+doc_id: QNT-D713-4652-9718
 edition: Febrero - Agosto 2023
 bibliography: references.bib
 csl: citation-es.csl
